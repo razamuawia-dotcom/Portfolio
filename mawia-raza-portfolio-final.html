@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mawia Raza | Digital Marketing & Data Entry Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  // EmailJS init — replace with your Public Key after signup at emailjs.com
+  (function(){
+    emailjs.init({ publicKey: "-MoXDM_amOjT0oGOg" });
+  })();
+</script>
+<style>
+  :root {
+    --navy: #050d1a;
+    --navy2: #091428;
+    --royal: #0a2060;
+    --blue: #1a3a8f;
+    --purple: #5b21b6;
+    --purple2: #7c3aed;
+    --cyan: #06b6d4;
+    --cyan2: #22d3ee;
+    --gold: #f0c040;
+    --white: #f0f4ff;
+    --glass: rgba(255,255,255,0.05);
+    --glass2: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.1);
+    --glow-cyan: 0 0 40px rgba(6,182,212,0.3);
+    --glow-purple: 0 0 40px rgba(124,58,237,0.3);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'DM Sans',sans-serif;
+    background:var(--navy);
+    color:var(--white);
+    overflow-x:hidden;
+    line-height:1.7;
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar{width:5px;}
+  ::-webkit-scrollbar-track{background:var(--navy2);}
+  ::-webkit-scrollbar-thumb{background:var(--purple2);border-radius:10px;}
+
+  /* NAV */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    padding:1rem 2rem;
+    display:flex;align-items:center;justify-content:space-between;
+    background:rgba(5,13,26,0.85);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--border);
+    transition:all 0.3s;
+  }
+  .nav-logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.6rem;font-weight:700;
+    background:linear-gradient(90deg,var(--cyan),var(--purple2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    letter-spacing:1px;
+  }
+  .nav-links{display:flex;gap:2rem;list-style:none;}
+  .nav-links a{
+    color:rgba(240,244,255,0.7);font-size:0.85rem;
+    text-decoration:none;letter-spacing:1px;text-transform:uppercase;
+    transition:color 0.3s;font-weight:500;
+  }
+  .nav-links a:hover{color:var(--cyan2);}
+  .nav-cta{
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    border:none;padding:0.5rem 1.4rem;border-radius:50px;
+    color:#fff;font-size:0.85rem;font-weight:600;cursor:pointer;
+    letter-spacing:1px;transition:all 0.3s;text-decoration:none;
+    box-shadow:0 0 20px rgba(124,58,237,0.4);
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(124,58,237,0.6);}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+  .hamburger span{width:25px;height:2px;background:var(--white);border-radius:2px;transition:all 0.3s;}
+
+  /* HERO */
+  #hero{
+    min-height:100vh;
+    display:grid;grid-template-columns:1fr 1fr;align-items:center;
+    padding:7rem 6rem 4rem;gap:4rem;
+    position:relative;overflow:hidden;
+  }
+  .hero-bg{
+    position:absolute;inset:0;
+    background:radial-gradient(ellipse 80% 60% at 70% 40%,rgba(91,33,182,0.25) 0%,transparent 60%),
+               radial-gradient(ellipse 60% 50% at 20% 80%,rgba(6,182,212,0.15) 0%,transparent 60%);
+  }
+  .hero-grid{
+    position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+    background-size:60px 60px;
+    mask-image:radial-gradient(ellipse at center,black 20%,transparent 80%);
+  }
+  .hero-text{position:relative;z-index:2;}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:0.5rem;
+    background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.3);
+    padding:0.4rem 1rem;border-radius:50px;margin-bottom:1.5rem;
+    font-size:0.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--cyan2);
+  }
+  .hero-badge .dot{width:6px;height:6px;background:var(--cyan2);border-radius:50%;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.5;transform:scale(1.3);}}
+  .hero-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2.8rem,5vw,4.2rem);
+    font-weight:700;line-height:1.1;
+    margin-bottom:1rem;
+  }
+  .hero-title .line2{
+    background:linear-gradient(90deg,var(--cyan2),var(--purple2),var(--cyan2));
+    background-size:200% auto;
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    animation:shine 4s linear infinite;
+  }
+  @keyframes shine{to{background-position:200% center;}}
+  .hero-sub{
+    color:rgba(240,244,255,0.65);font-size:1.05rem;
+    max-width:500px;margin-bottom:2.5rem;
+  }
+  .hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    border:none;padding:0.9rem 2rem;border-radius:50px;
+    color:#fff;font-size:0.9rem;font-weight:600;cursor:pointer;
+    letter-spacing:1px;transition:all 0.3s;text-decoration:none;
+    box-shadow:0 0 30px rgba(124,58,237,0.5);display:inline-block;
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 40px rgba(124,58,237,0.6);}
+  .btn-outline{
+    background:transparent;
+    border:1px solid rgba(6,182,212,0.5);
+    padding:0.9rem 2rem;border-radius:50px;
+    color:var(--cyan2);font-size:0.9rem;font-weight:600;cursor:pointer;
+    letter-spacing:1px;transition:all 0.3s;text-decoration:none;display:inline-block;
+  }
+  .btn-outline:hover{background:rgba(6,182,212,0.1);border-color:var(--cyan2);transform:translateY(-3px);}
+
+  /* HERO IMAGE */
+  .hero-image-wrap{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;}
+  .hero-img-ring{
+    position:relative;width:420px;height:420px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan),var(--purple2));
+    padding:3px;
+    animation:ring-spin 6s linear infinite;
+    box-shadow:0 0 60px rgba(124,58,237,0.5),0 0 120px rgba(6,182,212,0.3);
+  }
+  @keyframes ring-spin{0%{box-shadow:0 0 60px rgba(124,58,237,0.5),0 0 120px rgba(6,182,212,0.3);}50%{box-shadow:0 0 80px rgba(6,182,212,0.6),0 0 120px rgba(124,58,237,0.4);}100%{box-shadow:0 0 60px rgba(124,58,237,0.5),0 0 120px rgba(6,182,212,0.3);}}
+  .hero-img-inner{
+    width:100%;height:100%;border-radius:50%;
+    overflow:hidden;background:var(--navy2);
+  }
+  .hero-img-inner img{width:100%;height:100%;object-fit:cover;object-position:top center;}
+  .float-badge{
+    position:absolute;
+    background:var(--glass2);backdrop-filter:blur(20px);
+    border:1px solid var(--border);
+    border-radius:12px;padding:0.8rem 1.2rem;
+    display:flex;align-items:center;gap:0.7rem;
+    font-size:0.8rem;animation:float 4s ease-in-out infinite;
+  }
+  .float-badge:nth-child(2){top:30px;right:-30px;animation-delay:1s;}
+  .float-badge:nth-child(3){bottom:60px;left:-30px;animation-delay:2s;}
+  @keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+  .float-badge .fb-icon{font-size:1.3rem;}
+  .fb-label{font-size:0.7rem;color:rgba(240,244,255,0.6);}
+  .fb-val{font-weight:700;color:var(--cyan2);}
+
+  /* SECTION COMMONS */
+  section{padding:6rem 6rem;}
+  .section-label{
+    display:inline-block;
+    font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;
+    color:var(--cyan2);margin-bottom:0.8rem;font-family:'Space Mono',monospace;
+  }
+  .section-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2rem,4vw,3rem);font-weight:700;
+    margin-bottom:1rem;line-height:1.15;
+  }
+  .title-accent{
+    background:linear-gradient(90deg,var(--cyan2),var(--purple2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .section-sub{color:rgba(240,244,255,0.55);max-width:550px;margin-bottom:3rem;}
+  .divider{width:60px;height:2px;background:linear-gradient(90deg,var(--purple2),var(--cyan));margin:1rem 0 2rem;}
+
+  /* TRUST / COUNTERS */
+  #trust{
+    background:linear-gradient(135deg,rgba(10,32,96,0.4),rgba(91,33,182,0.2));
+    border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+    padding:4rem 6rem;
+  }
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;}
+  .trust-card{
+    text-align:center;padding:2rem 1rem;
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:16px;transition:all 0.3s;
+  }
+  .trust-card:hover{background:var(--glass2);transform:translateY(-5px);box-shadow:var(--glow-cyan);}
+  .trust-num{
+    font-family:'Cormorant Garamond',serif;
+    font-size:3.5rem;font-weight:700;
+    background:linear-gradient(90deg,var(--cyan2),var(--purple2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    display:block;
+  }
+  .trust-label{color:rgba(240,244,255,0.6);font-size:0.85rem;letter-spacing:1px;}
+
+  /* ABOUT */
+  #about{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+  .about-img-wrap{position:relative;}
+  .about-img-frame{
+    border-radius:20px;overflow:hidden;
+    border:1px solid var(--border);
+    box-shadow:0 0 60px rgba(124,58,237,0.3);
+    aspect-ratio:3/4;
+  }
+  .about-img-frame img{width:100%;height:100%;object-fit:cover;object-position:top;}
+  .about-tag{
+    position:absolute;bottom:-20px;right:-20px;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    padding:1.5rem;border-radius:16px;
+    text-align:center;box-shadow:0 10px 40px rgba(124,58,237,0.5);
+  }
+  .about-tag strong{display:block;font-size:2rem;font-family:'Cormorant Garamond',serif;}
+  .about-tag span{font-size:0.75rem;opacity:0.85;}
+  .about-features{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem;}
+  .about-feat{
+    display:flex;align-items:center;gap:0.7rem;
+    background:var(--glass);border:1px solid var(--border);
+    padding:0.8rem 1rem;border-radius:10px;font-size:0.85rem;
+  }
+  .about-feat i{color:var(--cyan2);}
+
+  /* SERVICES */
+  #services{background:linear-gradient(180deg,var(--navy2) 0%,var(--navy) 100%);}
+  .services-tabs{display:flex;gap:1rem;margin-bottom:3rem;flex-wrap:wrap;}
+  .stab{
+    padding:0.6rem 1.4rem;border-radius:50px;
+    border:1px solid var(--border);background:transparent;
+    color:rgba(240,244,255,0.6);cursor:pointer;transition:all 0.3s;
+    font-size:0.85rem;letter-spacing:1px;
+  }
+  .stab.active,.stab:hover{
+    background:linear-gradient(135deg,var(--purple2),var(--blue));
+    border-color:var(--purple2);color:#fff;
+    box-shadow:0 0 20px rgba(124,58,237,0.4);
+  }
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .svc-card{
+    background:var(--glass);
+    border:1px solid var(--border);
+    border-radius:20px;padding:2rem;
+    transition:all 0.4s;position:relative;overflow:hidden;cursor:pointer;
+  }
+  .svc-card::before{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(135deg,rgba(124,58,237,0.05),rgba(6,182,212,0.05));
+    opacity:0;transition:opacity 0.3s;
+  }
+  .svc-card:hover{transform:translateY(-8px);border-color:rgba(124,58,237,0.4);box-shadow:var(--glow-purple);}
+  .svc-card:hover::before{opacity:1;}
+  .svc-icon{
+    width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(135deg,var(--purple2),var(--blue));
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.3rem;margin-bottom:1.2rem;
+    box-shadow:0 0 20px rgba(124,58,237,0.4);
+  }
+  .svc-card h3{font-size:1rem;font-weight:600;margin-bottom:0.5rem;}
+  .svc-card p{color:rgba(240,244,255,0.5);font-size:0.85rem;}
+  .svc-price-row{margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;}
+  .svc-from{font-size:0.68rem;color:rgba(240,244,255,0.35);letter-spacing:1px;text-transform:uppercase;display:block;}
+  .svc-price{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;background:linear-gradient(90deg,var(--cyan2),var(--purple2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2;}
+  .svc-hire-btn{background:linear-gradient(135deg,var(--purple2),var(--cyan));color:#fff;padding:0.45rem 1rem;border-radius:50px;font-size:0.75rem;font-weight:600;text-decoration:none;letter-spacing:0.5px;box-shadow:0 0 15px rgba(124,58,237,0.4);transition:all 0.3s;white-space:nowrap;flex-shrink:0;}
+  .svc-hire-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(124,58,237,0.6);}
+  .svc-big-btn{
+    display:block;width:100%;margin-top:1.2rem;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    border:none;padding:0.8rem 1rem;border-radius:50px;
+    color:#fff;font-size:0.9rem;font-weight:700;cursor:pointer;
+    letter-spacing:1px;text-align:center;
+    box-shadow:0 0 22px rgba(124,58,237,0.4);
+    transition:all 0.3s;
+  }
+  .svc-big-btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(124,58,237,0.65);}
+  .svc-card:hover .svc-big-btn{box-shadow:0 8px 28px rgba(6,182,212,0.5);}
+  /* Quick Hire Modal */
+  .hire-modal{display:none;position:fixed;inset:0;z-index:10001;background:rgba(5,13,26,0.96);align-items:center;justify-content:center;padding:1rem;}
+  .hire-modal.open{display:flex;}
+  .hire-box{background:var(--navy2);border:1px solid rgba(124,58,237,0.4);border-radius:24px;padding:2.5rem;max-width:480px;width:100%;position:relative;box-shadow:0 0 60px rgba(124,58,237,0.3);}
+  .hire-box h2{font-family:'Cormorant Garamond',serif;font-size:1.8rem;margin-bottom:0.3rem;}
+  .hire-box .hire-service-name{color:var(--cyan2);font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:1.5rem;display:block;}
+  .hire-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;color:rgba(240,244,255,0.4);font-size:1.3rem;cursor:pointer;transition:color 0.2s;}
+  .hire-close:hover{color:#fff;}
+  .hire-status{margin-top:1rem;padding:0.8rem 1rem;border-radius:10px;font-size:0.85rem;display:none;}
+  .hire-status.success{display:block;background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.3);color:var(--cyan2);}
+  .hire-status.error{display:block;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);color:#f87171;}
+  /* Currency buttons */
+  .cbtn{background:var(--glass);border:1px solid var(--border);color:rgba(240,244,255,0.6);padding:0.35rem 0.9rem;border-radius:50px;cursor:pointer;font-size:0.78rem;transition:all 0.3s;}
+  .cbtn:hover,.cbtn.active{background:linear-gradient(135deg,var(--purple2),var(--blue));border-color:var(--purple2);color:#fff;box-shadow:0 0 14px rgba(124,58,237,0.4);}
+  /* Calendly modal */
+  .cal-modal{display:none;position:fixed;inset:0;z-index:10000;background:rgba(5,13,26,0.95);align-items:center;justify-content:center;}
+  .cal-modal.open{display:flex;}
+  .cal-box{background:var(--navy2);border:1px solid var(--border);border-radius:24px;padding:2.5rem;max-width:520px;width:90%;text-align:center;position:relative;}
+  .cal-box h2{font-family:'Cormorant Garamond',serif;font-size:2rem;margin-bottom:0.5rem;}
+  .cal-box p{color:rgba(240,244,255,0.6);margin-bottom:2rem;font-size:0.9rem;}
+  .cal-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;color:rgba(240,244,255,0.5);font-size:1.3rem;cursor:pointer;}
+  .cal-close:hover{color:#fff;}
+  .cal-embed{border-radius:14px;overflow:hidden;border:1px solid var(--border);}
+
+  /* PORTFOLIO */
+  #portfolio{padding:6rem;}
+  .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .port-card{
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:20px;overflow:hidden;transition:all 0.4s;
+  }
+  .port-card:hover{transform:translateY(-8px);box-shadow:var(--glow-cyan);}
+  .port-thumb{
+    height:200px;
+    background:linear-gradient(135deg,var(--royal),var(--purple));
+    display:flex;align-items:center;justify-content:center;
+    font-size:3rem;position:relative;overflow:hidden;
+  }
+  .port-thumb::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 50%,rgba(5,13,26,0.8) 100%);
+  }
+  .port-body{padding:1.5rem;}
+  .port-badge{
+    display:inline-block;
+    background:rgba(6,182,212,0.15);border:1px solid rgba(6,182,212,0.3);
+    color:var(--cyan2);padding:0.2rem 0.7rem;border-radius:50px;
+    font-size:0.7rem;letter-spacing:1px;margin-bottom:0.8rem;
+  }
+  .port-card h3{font-size:0.95rem;font-weight:600;margin-bottom:0.4rem;}
+  .port-card p{color:rgba(240,244,255,0.5);font-size:0.8rem;}
+  .port-stats{display:flex;gap:1rem;margin-top:1rem;}
+  .pstat{text-align:center;}
+  .pstat strong{display:block;color:var(--cyan2);font-size:1rem;font-family:'Space Mono',monospace;}
+  .pstat span{font-size:0.7rem;color:rgba(240,244,255,0.4);}
+
+  /* WHY ME */
+  #why{background:linear-gradient(135deg,rgba(10,32,96,0.3),rgba(91,33,182,0.15));}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .why-card{
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:20px;padding:2rem;text-align:center;transition:all 0.4s;
+  }
+  .why-card:hover{background:var(--glass2);transform:translateY(-8px);box-shadow:var(--glow-purple);}
+  .why-icon{
+    width:64px;height:64px;border-radius:50%;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.6rem;margin:0 auto 1.2rem;
+  }
+  .why-card h3{font-size:1rem;font-weight:600;margin-bottom:0.5rem;}
+  .why-card p{color:rgba(240,244,255,0.5);font-size:0.85rem;}
+
+  /* TESTIMONIALS */
+  #testimonials{padding:6rem;}
+  .testi-slider{position:relative;overflow:hidden;}
+  .testi-track{display:flex;transition:transform 0.5s ease;}
+  .testi-card{
+    min-width:100%;
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:24px;padding:3rem;position:relative;overflow:hidden;
+  }
+  .testi-card::before{
+    content:'"';
+    position:absolute;top:-20px;left:2rem;
+    font-size:12rem;line-height:1;
+    font-family:'Cormorant Garamond',serif;
+    color:rgba(124,58,237,0.15);
+  }
+  .testi-text{font-size:1.1rem;color:rgba(240,244,255,0.8);line-height:1.8;margin-bottom:2rem;position:relative;z-index:1;}
+  .testi-author{display:flex;align-items:center;gap:1rem;}
+  .testi-avatar{
+    width:52px;height:52px;border-radius:50%;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.3rem;font-weight:700;
+  }
+  .testi-name{font-weight:600;font-size:0.95rem;}
+  .testi-role{font-size:0.8rem;color:rgba(240,244,255,0.5);}
+  .testi-stars{color:var(--gold);font-size:0.85rem;margin-top:0.2rem;}
+  .testi-controls{display:flex;justify-content:center;gap:1rem;margin-top:2rem;}
+  .testi-btn{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--glass);border:1px solid var(--border);
+    color:var(--white);cursor:pointer;
+    display:flex;align-items:center;justify-content:center;
+    transition:all 0.3s;font-size:0.9rem;
+  }
+  .testi-btn:hover{background:var(--purple2);border-color:var(--purple2);}
+  .testi-dots{display:flex;gap:0.5rem;align-items:center;}
+  .tdot{width:8px;height:8px;border-radius:50%;background:var(--border);cursor:pointer;transition:all 0.3s;}
+  .tdot.active{background:var(--cyan2);width:24px;border-radius:4px;}
+
+  /* REVIEW FORM */
+  #reviews{padding:4rem 6rem;background:linear-gradient(180deg,var(--navy2) 0%,var(--navy) 100%);}
+  .review-form-box{
+    max-width:680px;margin:0 auto;
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:24px;padding:2.5rem;
+  }
+  .star-picker{display:flex;gap:0.5rem;margin-bottom:1.5rem;flex-direction:row-reverse;justify-content:flex-end;}
+  .star-picker input{display:none;}
+  .star-picker label{font-size:2rem;cursor:pointer;color:rgba(255,255,255,0.2);transition:color 0.2s;}
+  .star-picker label:hover,
+  .star-picker label:hover ~ label,
+  .star-picker input:checked ~ label{color:var(--gold);}
+  .review-submitted{text-align:center;padding:2rem;display:none;}
+  .review-submitted .big-check{font-size:4rem;margin-bottom:1rem;}
+
+  /* SKILLS */
+  #skills{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);padding:6rem;}
+  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;}
+  .skill-item{margin-bottom:1.5rem;}
+  .skill-header{display:flex;justify-content:space-between;margin-bottom:0.6rem;font-size:0.85rem;}
+  .skill-pct{color:var(--cyan2);font-family:'Space Mono',monospace;font-size:0.8rem;}
+  .skill-bar{height:6px;background:rgba(255,255,255,0.08);border-radius:6px;overflow:hidden;}
+  .skill-fill{
+    height:100%;border-radius:6px;
+    background:linear-gradient(90deg,var(--purple2),var(--cyan));
+    width:0;transition:width 1.5s ease;
+  }
+  .skill-cards-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:3rem;}
+  .skcard{
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:16px;padding:1.4rem;text-align:center;
+    transition:all 0.3s;
+  }
+  .skcard:hover{background:var(--glass2);transform:translateY(-5px);box-shadow:var(--glow-purple);}
+  .skcard-icon{font-size:2rem;margin-bottom:0.6rem;}
+  .skcard h4{font-size:0.82rem;font-weight:600;}
+
+  /* RESUME */
+  #resume{padding:6rem;background:linear-gradient(135deg,rgba(10,32,96,0.3),rgba(5,13,26,1));}
+  .resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;}
+  .resume-section{margin-bottom:2.5rem;}
+  .resume-section h3{
+    font-size:1rem;font-weight:600;color:var(--cyan2);
+    letter-spacing:2px;text-transform:uppercase;
+    font-family:'Space Mono',monospace;
+    margin-bottom:1.2rem;padding-bottom:0.6rem;
+    border-bottom:1px solid var(--border);
+  }
+  .resume-item{padding:1rem;background:var(--glass);border-left:2px solid var(--purple2);border-radius:0 10px 10px 0;margin-bottom:0.8rem;}
+  .resume-item h4{font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;}
+  .resume-item p{font-size:0.8rem;color:rgba(240,244,255,0.5);}
+  .resume-tag{
+    display:inline-block;margin:0.2rem;
+    background:rgba(124,58,237,0.15);border:1px solid rgba(124,58,237,0.3);
+    color:var(--purple2);padding:0.25rem 0.7rem;border-radius:50px;font-size:0.77rem;
+  }
+  /* NOTE: To add PDF download, replace href="#" below with the path to your uploaded PDF, e.g., href="mawia-raza-resume.pdf" */
+  .btn-download{
+    display:inline-flex;align-items:center;gap:0.7rem;
+    background:linear-gradient(135deg,var(--purple2),var(--cyan));
+    color:#fff;padding:1rem 2rem;border-radius:50px;
+    text-decoration:none;font-weight:600;font-size:0.9rem;
+    margin-top:1.5rem;transition:all 0.3s;
+    box-shadow:0 0 30px rgba(124,58,237,0.4);
+  }
+  .btn-download:hover{transform:translateY(-3px);box-shadow:0 10px 40px rgba(124,58,237,0.6);}
+
+  /* CONTACT */
+  #contact{padding:6rem;background:var(--navy2);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:5rem;align-items:start;}
+  .contact-info h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.5rem;font-weight:700;margin-bottom:1rem;
+  }
+  .contact-info p{color:rgba(240,244,255,0.6);margin-bottom:2rem;}
+  .contact-links{display:flex;flex-direction:column;gap:1rem;}
+  .clink{
+    display:flex;align-items:center;gap:1rem;
+    background:var(--glass);border:1px solid var(--border);
+    padding:1rem 1.4rem;border-radius:14px;
+    color:var(--white);text-decoration:none;transition:all 0.3s;
+  }
+  .clink:hover{background:var(--glass2);border-color:rgba(6,182,212,0.4);transform:translateX(5px);}
+  .clink-icon{
+    width:40px;height:40px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+    background:linear-gradient(135deg,var(--purple2),var(--blue));
+    flex-shrink:0;
+  }
+  .clink-text span{display:block;font-size:0.7rem;color:rgba(240,244,255,0.4);text-transform:uppercase;letter-spacing:1px;}
+  .clink-text strong{font-size:0.85rem;}
+  .social-row{display:flex;gap:1rem;margin-top:2rem;}
+  .soc-btn{
+    width:44px;height:44px;border-radius:12px;
+    background:var(--glass);border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);font-size:1rem;text-decoration:none;
+    transition:all 0.3s;
+  }
+  .soc-btn:hover{background:linear-gradient(135deg,var(--purple2),var(--cyan));border-color:transparent;transform:translateY(-3px);box-shadow:var(--glow-purple);}
+  .contact-form{
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:24px;padding:2.5rem;
+    backdrop-filter:blur(20px);
+  }
+  .form-group{margin-bottom:1.4rem;}
+  .form-group label{display:block;font-size:0.78rem;letter-spacing:1px;text-transform:uppercase;color:rgba(240,244,255,0.5);margin-bottom:0.5rem;}
+  .form-group input,.form-group textarea,.form-group select{
+    width:100%;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:10px;padding:0.9rem 1rem;
+    color:var(--white);font-family:'DM Sans',sans-serif;font-size:0.9rem;
+    transition:all 0.3s;outline:none;resize:none;
+  }
+  .form-group input:focus,.form-group textarea:focus,.form-group select:focus{
+    border-color:rgba(124,58,237,0.6);
+    background:rgba(124,58,237,0.08);
+    box-shadow:0 0 20px rgba(124,58,237,0.2);
+  }
+  .form-group select option{background:var(--navy2);}
+
+
+  /* FOOTER */
+  footer{
+    padding:3rem 6rem;
+    background:var(--navy);
+    border-top:1px solid var(--border);
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:1rem;
+  }
+  .footer-logo{
+    font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;
+    background:linear-gradient(90deg,var(--cyan),var(--purple2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  footer p{color:rgba(240,244,255,0.4);font-size:0.8rem;}
+  .footer-links{display:flex;gap:1.5rem;}
+  .footer-links a{color:rgba(240,244,255,0.4);text-decoration:none;font-size:0.8rem;transition:color 0.3s;}
+  .footer-links a:hover{color:var(--cyan2);}
+
+  /* === FUNNEL PAGES === */
+  .funnel-page{
+    display:none;
+    position:fixed;inset:0;z-index:9999;
+    background:var(--navy);
+    overflow-y:auto;
+  }
+  .funnel-page.active{display:flex;flex-direction:column;}
+  .funnel-nav{
+    padding:1.5rem 3rem;
+    display:flex;align-items:center;justify-content:space-between;
+    border-bottom:1px solid var(--border);
+    background:rgba(5,13,26,0.9);
+  }
+  .funnel-close{
+    background:var(--glass);border:1px solid var(--border);
+    color:var(--white);padding:0.5rem 1rem;border-radius:50px;
+    cursor:pointer;font-size:0.85rem;transition:all 0.3s;
+  }
+  .funnel-close:hover{background:rgba(255,255,255,0.1);}
+  .funnel-progress{display:flex;gap:0.5rem;align-items:center;}
+  .fpstep{
+    width:32px;height:4px;border-radius:4px;
+    background:var(--border);transition:all 0.3s;
+  }
+  .fpstep.done{background:var(--cyan2);}
+  .fpstep.active{background:var(--purple2);}
+  .funnel-content{
+    flex:1;display:flex;align-items:center;justify-content:center;
+    padding:4rem 2rem;
+  }
+  .funnel-box{max-width:600px;width:100%;text-align:center;}
+  .funnel-box .section-label{display:block;margin-bottom:1rem;}
+  .funnel-box h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(2rem,4vw,3rem);font-weight:700;
+    margin-bottom:1.2rem;line-height:1.15;
+  }
+  .funnel-box p{color:rgba(240,244,255,0.65);margin-bottom:2rem;font-size:1rem;}
+  .funnel-options{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0;}
+  .fopt{
+    background:var(--glass);border:2px solid var(--border);
+    border-radius:16px;padding:1.5rem;cursor:pointer;
+    transition:all 0.3s;font-size:1rem;font-weight:600;
+    display:flex;flex-direction:column;align-items:center;gap:0.5rem;
+  }
+  .fopt .fopt-icon{font-size:2rem;}
+  .fopt:hover,.fopt.selected{
+    border-color:var(--purple2);
+    background:rgba(124,58,237,0.15);
+    box-shadow:0 0 20px rgba(124,58,237,0.3);
+  }
+  .fopt.yes-opt:hover,.fopt.yes-opt.selected{border-color:var(--cyan2);background:rgba(6,182,212,0.1);box-shadow:0 0 20px rgba(6,182,212,0.3);}
+  .funnel-denied{
+    background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);
+    border-radius:16px;padding:2rem;margin-top:1.5rem;
+    display:none;
+  }
+  .funnel-denied.show{display:block;}
+  .funnel-denied p{color:rgba(239,68,68,0.9);margin:0;}
+  .funnel-q{margin-bottom:2.5rem;text-align:left;}
+  .funnel-q label{font-weight:600;font-size:1rem;display:block;margin-bottom:1rem;}
+  .f3-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem;}
+  .f3-trust{
+    background:var(--glass);border:1px solid var(--border);
+    border-radius:14px;padding:1.2rem;text-align:center;font-size:0.85rem;
+  }
+  .f3-trust i{display:block;font-size:1.5rem;color:var(--cyan2);margin-bottom:0.5rem;}
+  .funnel-form .form-group{text-align:left;}
+
+  /* ANIMATIONS */
+  .fade-up{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
+  .fade-up.visible{opacity:1;transform:none;}
+
+  /* MOBILE */
+  @media(max-width:1024px){
+    #hero{grid-template-columns:1fr;padding:6rem 3rem 4rem;text-align:center;}
+    .hero-image-wrap{justify-content:center;}
+    .hero-img-ring{width:320px;height:320px;}
+    .float-badge:nth-child(2){right:0;}
+    .float-badge:nth-child(3){left:0;}
+    section,#portfolio,#skills,#resume,#contact,#testimonials{padding:5rem 3rem;}
+    #trust{padding:3rem;}
+    footer{padding:2rem 3rem;}
+    .trust-grid{grid-template-columns:repeat(2,1fr);}
+    #about{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .portfolio-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .skills-grid{grid-template-columns:1fr;}
+    .skill-cards-grid{grid-template-columns:repeat(3,1fr);}
+    .resume-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .f3-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:768px){
+    nav{padding:1rem;}
+    .nav-links{
+      display:none;flex-direction:column;
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--navy2);padding:2rem;gap:1.5rem;
+      border-bottom:1px solid var(--border);
+    }
+    .nav-links.open{display:flex;}
+    .hamburger{display:flex;}
+    .nav-cta{display:none;}
+    #hero{padding:5rem 1.5rem 3rem;}
+    section,#portfolio,#skills,#resume,#contact,#testimonials{padding:4rem 1.5rem;}
+    #trust{padding:3rem 1.5rem;}
+    footer{padding:2rem 1.5rem;flex-direction:column;text-align:center;}
+    .services-grid,.portfolio-grid,.why-grid,.skill-cards-grid{grid-template-columns:1fr;}
+    .funnel-nav{padding:1rem 1.5rem;}
+    .f3-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="mainNav">
+  <div class="nav-logo">MR.</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#funnel-1" class="nav-cta" onclick="openFunnel()">Work With Me</a>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-text fade-up">
+    <div class="hero-badge"><span class="dot"></span> Available for Projects</div>
+    <h1 class="hero-title">
+      Mawia Raza<br>
+      <span class="line2">Digital Marketing &<br>Data Entry Specialist</span>
+    </h1>
+    <p class="hero-sub">Helping businesses grow online & manage data with accuracy, speed, and professionalism.</p>
+    <div class="hero-btns">
+      <a href="javascript:void(0)" class="btn-primary" onclick="openFunnel()">Hire Me</a>
+      <a href="#portfolio" class="btn-outline">View Portfolio</a>
+    </div>
+  </div>
+  <div class="hero-image-wrap fade-up">
+    <div class="hero-img-ring">
+      <div class="hero-img-inner">
+        <!-- Hero image: replace src to update profile photo -->
+        <img src="https://scontent.flhe17-1.fna.fbcdn.net/v/t39.30808-6/668863933_122257353920255589_8509656106197050221_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFCckI-4xRCZ_RcWQNMjPzcbnARwbOW_FlucBHBs5b8WU150lhFBLxLT8N1noNxatg86gF4GhaQwybMBFkf-S8q&_nc_ohc=Qnj5PYQnYacQ7kNvwFRIDEf&_nc_oc=AdovaJEg7BDx2oqSIlEHLgxNuhbPnf71RynIMtQfi5QmjReZ_cxV4ua_nf1Yd2HrXlQ&_nc_zt=23&_nc_ht=scontent.flhe17-1.fna&_nc_gid=mk8aPf3RZUFk06xfEwUrUQ&_nc_ss=7b2a8&oh=00_Af4cpiGHfdM8kZjGuFJqJy6ptlrHAwNu95_3leq70v150Q&oe=69FBA90C" alt="Mawia Raza" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'420\' height=\'420\' viewBox=\'0 0 420 420\'%3E%3Crect width=\'420\' height=\'420\' fill=\'%23091428\'/%3E%3Ccircle cx=\'210\' cy=\'160\' r=\'80\' fill=\'%231a3a8f\'/%3E%3Cellipse cx=\'210\' cy=\'370\' rx=\'130\' ry=\'90\' fill=\'%231a3a8f\'/%3E%3Ctext x=\'210\' y=\'215\' text-anchor=\'middle\' fill=\'%2322d3ee\' font-size=\'28\' font-family=\'sans-serif\'%3EMR%3C/text%3E%3C/svg%3E'">
+      </div>
+    </div>
+    <div class="float-badge">
+      <span class="fb-icon">📈</span>
+      <div><div class="fb-val">50+</div><div class="fb-label">Projects Done</div></div>
+    </div>
+    <div class="float-badge">
+      <span class="fb-icon">🎯</span>
+      <div><div class="fb-val">99.8%</div><div class="fb-label">Accuracy Rate</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST ===== -->
+<div id="trust">
+  <div class="trust-grid">
+    <div class="trust-card fade-up">
+      <span class="trust-num counter" data-target="50">0</span>
+      <div class="trust-label">Projects Completed</div>
+    </div>
+    <div class="trust-card fade-up">
+      <span class="trust-num counter" data-target="40">0</span>
+      <div class="trust-label">Clients Served</div>
+    </div>
+    <div class="trust-card fade-up">
+      <span class="trust-num counter" data-target="99" data-suffix="%">0</span>
+      <div class="trust-label">Data Accuracy Rate</div>
+    </div>
+    <div class="trust-card fade-up">
+      <span class="trust-num counter" data-target="95" data-suffix="%">0</span>
+      <div class="trust-label">Marketing Success</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-img-wrap fade-up">
+    <div class="about-img-frame">
+      <img src="https://scontent.flhe17-1.fna.fbcdn.net/v/t39.30808-6/668863933_122257353920255589_8509656106197050221_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFCckI-4xRCZ_RcWQNMjPzcbnARwbOW_FlucBHBs5b8WU150lhFBLxLT8N1noNxatg86gF4GhaQwybMBFkf-S8q&_nc_ohc=Qnj5PYQnYacQ7kNvwFRIDEf&_nc_oc=AdovaJEg7BDx2oqSIlEHLgxNuhbPnf71RynIMtQfi5QmjReZ_cxV4ua_nf1Yd2HrXlQ&_nc_zt=23&_nc_ht=scontent.flhe17-1.fna&_nc_gid=mk8aPf3RZUFk06xfEwUrUQ&_nc_ss=7b2a8&oh=00_Af4cpiGHfdM8kZjGuFJqJy6ptlrHAwNu95_3leq70v150Q&oe=69FBA90C" alt="Mawia Raza" onerror="this.style.display='none'">
+    </div>
+    <div class="about-tag">
+      <strong>3+</strong>
+      <span>Years of Excellence</span>
+    </div>
+  </div>
+  <div class="fade-up">
+    <span class="section-label">// About Me</span>
+    <h2 class="section-title">Precision & Growth<br><span class="title-accent">In Every Project</span></h2>
+    <div class="divider"></div>
+    <p style="color:rgba(240,244,255,0.65);margin-bottom:1.5rem;">Mawia Raza is a multi-skilled professional specializing in Digital Marketing and Data Entry services. With expertise in SEO, Social Media Marketing, Lead Generation, and accurate Data Management, I help businesses grow online while ensuring their data is organized, clean, and reliable.</p>
+    <p style="color:rgba(240,244,255,0.5);margin-bottom:2rem;">Based in Pakistan, I work with international clients to deliver measurable results — whether it's boosting online visibility, generating qualified leads, or maintaining pristine data records.</p>
+    <div class="about-features">
+      <div class="about-feat"><i class="fas fa-check-circle"></i> SEO & Growth Strategy</div>
+      <div class="about-feat"><i class="fas fa-check-circle"></i> Social Media Marketing</div>
+      <div class="about-feat"><i class="fas fa-check-circle"></i> Data Entry & Management</div>
+      <div class="about-feat"><i class="fas fa-check-circle"></i> Lead Generation</div>
+      <div class="about-feat"><i class="fas fa-check-circle"></i> Virtual Assistance</div>
+      <div class="about-feat"><i class="fas fa-check-circle"></i> Excel & Google Sheets</div>
+    </div>
+    <a href="#contact" class="btn-primary" style="display:inline-block;margin-top:2rem;">Get In Touch</a>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div style="text-align:center;margin-bottom:1rem;">
+    <span class="section-label">// What I Offer</span>
+    <h2 class="section-title">Premium <span class="title-accent">Services</span></h2>
+    <div class="divider" style="margin:0.5rem auto 1.5rem;"></div>
+  </div>
+  <div class="services-tabs" style="justify-content:center;margin-bottom:2.5rem;">
+    <button class="stab active" onclick="filterServices('all',this)">All Services</button>
+    <button class="stab" onclick="filterServices('marketing',this)">Digital Marketing</button>
+    <button class="stab" onclick="filterServices('data',this)">Data & Admin</button>
+  </div>
+  <!-- Currency converter bar -->
+  <div style="display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap;">
+    <span style="font-size:0.78rem;color:rgba(240,244,255,0.5);letter-spacing:1px;">💱 SHOW PRICES IN:</span>
+    <div id="currencyBtns" style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;">
+      <button class="cbtn active" onclick="setCurrency('PKR')">🇵🇰 PKR</button>
+      <button class="cbtn" onclick="setCurrency('USD')">🇺🇸 USD</button>
+      <button class="cbtn" onclick="setCurrency('EUR')">🇪🇺 EUR</button>
+      <button class="cbtn" onclick="setCurrency('GBP')">🇬🇧 GBP</button>
+      <button class="cbtn" onclick="setCurrency('AED')">🇦🇪 AED</button>
+      <button class="cbtn" onclick="setCurrency('SAR')">🇸🇦 SAR</button>
+      <button class="cbtn" onclick="setCurrency('CAD')">🇨🇦 CAD</button>
+      <button class="cbtn" onclick="setCurrency('AUD')">🇦🇺 AUD</button>
+    </div>
+  </div>
+
+  <div class="services-grid">
+    <!-- MARKETING: base PKR 150,000/mo -->
+    <div class="svc-card fade-up" data-cat="marketing" onclick="openFunnel('SEO Optimization')">
+      <div class="svc-icon">🔍</div>
+      <h3>SEO Optimization</h3>
+      <p>Boost your website's organic rankings and drive targeted traffic with proven on-page and off-page SEO strategies.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="150000" data-period="/mo"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('SEO Optimization')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('SEO Optimization')">
+        🚀 Get SEO Service <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="marketing" onclick="openFunnel('Social Media Management')">
+      <div class="svc-icon">📱</div>
+      <h3>Social Media Management</h3>
+      <p>Build brand presence across all platforms — content strategy, scheduling, engagement, and growth tactics.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="30000" data-period="/mo"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Social Media Management')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Social Media Management')">
+        📱 Get Social Media Service <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="marketing" onclick="openFunnel('Lead Generation')">
+      <div class="svc-icon">🎯</div>
+      <h3>Lead Generation</h3>
+      <p>Attract, qualify, and convert potential customers into paying clients through targeted outreach and funnels.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="150000" data-period="/mo"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Lead Generation')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Lead Generation')">
+        🎯 Get Lead Generation <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="marketing" onclick="openFunnel('Paid Ads Management')">
+      <div class="svc-icon">💰</div>
+      <h3>Paid Ads Management</h3>
+      <p>Strategic Google & Meta advertising campaigns that maximize ROI and minimize wasted ad spend.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="150000" data-period="/mo"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Paid Ads Management')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Paid Ads Management')">
+        💰 Get Paid Ads Service <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="marketing" onclick="openFunnel('Growth Strategy')">
+      <div class="svc-icon">📊</div>
+      <h3>Growth Strategy</h3>
+      <p>Custom roadmaps for sustainable business growth — analytics, reporting, and ongoing optimization.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="150000" data-period="/mo"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Growth Strategy')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Growth Strategy')">
+        📊 Get Growth Strategy <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <!-- DATA SERVICES: per project -->
+    <div class="svc-card fade-up" data-cat="data" onclick="openFunnel('Excel / Google Sheets')">
+      <div class="svc-icon">📋</div>
+      <h3>Excel / Google Sheets</h3>
+      <p>Accurate data entry, spreadsheet management, formula setup, and automated reporting dashboards.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="5000" data-period="/project"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Excel / Google Sheets')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Excel / Google Sheets')">
+        📋 Get Excel Service <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="data" onclick="openFunnel('Web Research')">
+      <div class="svc-icon">🌐</div>
+      <h3>Web Research</h3>
+      <p>In-depth research, data scraping, market analysis, and competitor intelligence gathering.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="4000" data-period="/project"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Web Research')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Web Research')">
+        🌐 Get Web Research <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="data" onclick="openFunnel('PDF to Word/Excel')">
+      <div class="svc-icon">📄</div>
+      <h3>PDF to Word/Excel</h3>
+      <p>Fast, accurate document conversion preserving original formatting and data integrity.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="3000" data-period="/project"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('PDF to Word/Excel')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('PDF to Word/Excel')">
+        📄 Get PDF Conversion <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+    <div class="svc-card fade-up" data-cat="data" onclick="openFunnel('Data Cleaning & Formatting')">
+      <div class="svc-icon">🧹</div>
+      <h3>Data Cleaning & Formatting</h3>
+      <p>Remove duplicates, standardize formats, validate data, and ensure database quality.</p>
+      <div class="svc-price-row">
+        <div><span class="svc-from">Starting From</span><div class="svc-price price-tag" data-pkr="5000" data-period="/project"></div></div>
+        <a href="javascript:void(0)" onclick="openFunnel('Data Cleaning & Formatting')" class="svc-hire-btn">Hire Now</a>
+      </div>
+      <button class="svc-big-btn" onclick="openFunnel('Data Cleaning & Formatting')">
+        🧹 Get Data Cleaning <span style="margin-left:0.4rem;">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- HIRE ME CTA -->
+  <div style="text-align:center;margin-top:3.5rem;">
+    <p style="color:rgba(240,244,255,0.5);font-size:0.95rem;margin-bottom:1.2rem;">Ready to take your business to the next level?</p>
+    <button onclick="openFunnel()" class="btn-primary" style="border:none;cursor:pointer;font-size:1rem;padding:1rem 3rem;box-shadow:0 0 40px rgba(124,58,237,0.5);">
+      <i class="fas fa-handshake" style="margin-right:0.6rem;"></i>Hire Me
+    </button>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section id="portfolio" style="padding:6rem;">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="section-label">// My Work</span>
+    <h2 class="section-title">Portfolio <span class="title-accent">& Results</span></h2>
+    <div class="divider" style="margin:0.5rem auto;"></div>
+  </div>
+  <div class="portfolio-grid">
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#0a2060,#5b21b6);">📱</div>
+      <div class="port-body">
+        <span class="port-badge">Social Media</span>
+        <h3>Instagram Growth Campaign</h3>
+        <p>Organic growth strategy for an e-commerce brand targeting South Asian markets.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>+340%</strong><span>Followers</span></div>
+          <div class="pstat"><strong>5.8%</strong><span>Eng. Rate</span></div>
+          <div class="pstat"><strong>3mo</strong><span>Timeline</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#1a3a8f,#06b6d4);">🔍</div>
+      <div class="port-body">
+        <span class="port-badge">SEO</span>
+        <h3>E-Commerce SEO Overhaul</h3>
+        <p>Complete on-page optimization, technical SEO, and content strategy for online store.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>+280%</strong><span>Traffic</span></div>
+          <div class="pstat"><strong>Page 1</strong><span>Rankings</span></div>
+          <div class="pstat"><strong>6mo</strong><span>Timeline</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#7c3aed,#0a2060);">🎯</div>
+      <div class="port-body">
+        <span class="port-badge">Lead Generation</span>
+        <h3>B2B Lead Generation System</h3>
+        <p>LinkedIn outreach + email sequences for a SaaS company seeking enterprise clients.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>150+</strong><span>Leads/mo</span></div>
+          <div class="pstat"><strong>22%</strong><span>Conv. Rate</span></div>
+          <div class="pstat"><strong>4mo</strong><span>Timeline</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#022c22,#065f46);">📊</div>
+      <div class="port-body">
+        <span class="port-badge">Data Entry</span>
+        <h3>10,000+ Records Migration</h3>
+        <p>Bulk data entry, cleaning, and formatting for a real estate CRM database project.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>10K+</strong><span>Records</span></div>
+          <div class="pstat"><strong>99.8%</strong><span>Accuracy</span></div>
+          <div class="pstat"><strong>5 days</strong><span>Delivery</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#1e3a5f,#0891b2);">💰</div>
+      <div class="port-body">
+        <span class="port-badge">Paid Ads</span>
+        <h3>Facebook Ads Campaign</h3>
+        <p>Product launch campaign with A/B testing, audience targeting, and budget optimization.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>4.2x</strong><span>ROAS</span></div>
+          <div class="pstat"><strong>-35%</strong><span>CPA Drop</span></div>
+          <div class="pstat"><strong>2mo</strong><span>Timeline</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="port-card fade-up">
+      <div class="port-thumb" style="background:linear-gradient(135deg,#3b1f72,#1a3a8f);">🌐</div>
+      <div class="port-body">
+        <span class="port-badge">Web Research</span>
+        <h3>Market Intelligence Report</h3>
+        <p>Comprehensive competitor analysis and market research for a European startup.</p>
+        <div class="port-stats">
+          <div class="pstat"><strong>50+</strong><span>Competitors</span></div>
+          <div class="pstat"><strong>100%</strong><span>On-time</span></div>
+          <div class="pstat"><strong>2 weeks</strong><span>Timeline</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY ME ===== -->
+<section id="why">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="section-label">// Why Choose Me</span>
+    <h2 class="section-title">Why Work <span class="title-accent">With Me</span></h2>
+    <div class="divider" style="margin:0.5rem auto;"></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-up">
+      <div class="why-icon">🧠</div>
+      <h3>Dual Expertise</h3>
+      <p>Rare combination of Digital Marketing AND Data Entry mastery — one person, two powerful skill sets for your business.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">⚡</div>
+      <h3>Fast Delivery</h3>
+      <p>Projects delivered on time, every time. I respect your deadlines as much as you do — no excuses, only results.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">🎯</div>
+      <h3>High Accuracy</h3>
+      <p>99.8% data accuracy rate and meticulous attention to detail in every deliverable — errors are not in my vocabulary.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">💬</div>
+      <h3>Pro Communication</h3>
+      <p>Clear, prompt, and professional communication. You're always informed — no ghosting, no surprises.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">🤝</div>
+      <h3>Client-Focused</h3>
+      <p>Your success is my priority. I tailor every strategy to your unique business needs and goals.</p>
+    </div>
+    <div class="why-card fade-up">
+      <div class="why-icon">🌍</div>
+      <h3>International Ready</h3>
+      <p>Experienced working with global clients across time zones — flexible, remote-ready, and culturally aware.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="section-label">// Client Reviews</span>
+    <h2 class="section-title">What Clients <span class="title-accent">Say</span></h2>
+    <div class="divider" style="margin:0.5rem auto;"></div>
+  </div>
+  <div class="testi-slider">
+    <div class="testi-track" id="testiTrack">
+      <!-- Reviews rendered dynamically by JS -->
+    </div>
+  </div>
+  <div class="testi-controls">
+    <button class="testi-btn" onclick="slideTesti(-1)"><i class="fas fa-chevron-left"></i></button>
+    <div class="testi-dots" id="testiDots">
+      <!-- Dots rendered dynamically by JS -->
+    </div>
+    <button class="testi-btn" onclick="slideTesti(1)"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</section>
+
+<!-- ===== WRITE A REVIEW ===== -->
+<section id="reviews">
+  <div style="text-align:center;margin-bottom:2.5rem;">
+    <span class="section-label">// Share Your Experience</span>
+    <h2 class="section-title">Write a <span class="title-accent">Review</span></h2>
+    <div class="divider" style="margin:0.5rem auto 1rem;"></div>
+    <p style="color:rgba(240,244,255,0.5);font-size:0.9rem;">Worked with Mawia? Your review will appear after admin approval.</p>
+  </div>
+  <div class="review-form-box fade-up">
+    <div id="reviewFormWrap">
+      <form onsubmit="submitReview(event)">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input id="rv_name" type="text" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label>Role / Company</label>
+            <input id="rv_role" type="text" placeholder="CEO, Acme Inc.">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Your Rating *</label>
+          <div class="star-picker">
+            <input type="radio" id="s5" name="stars" value="5"><label for="s5">★</label>
+            <input type="radio" id="s4" name="stars" value="4"><label for="s4">★</label>
+            <input type="radio" id="s3" name="stars" value="3"><label for="s3">★</label>
+            <input type="radio" id="s2" name="stars" value="2"><label for="s2">★</label>
+            <input type="radio" id="s1" name="stars" value="1"><label for="s1">★</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Your Review *</label>
+          <textarea id="rv_text" rows="4" placeholder="Share your experience working with Mawia..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;border:none;padding:1rem;cursor:pointer;font-size:0.95rem;">
+          Submit Review <i class="fas fa-star" style="margin-left:0.5rem;"></i>
+        </button>
+      </form>
+    </div>
+    <div class="review-submitted" id="reviewThanks">
+      <div class="big-check">⭐</div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;margin-bottom:0.5rem;">Thank You!</h3>
+      <p style="color:rgba(240,244,255,0.6);">Your review has been submitted and is pending admin approval. It will appear in the Client Reviews section once approved.</p>
+      <button onclick="resetReviewForm()" class="btn-outline" style="margin-top:1.5rem;cursor:pointer;">Write Another</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="section-label">// Expertise</span>
+    <h2 class="section-title">My <span class="title-accent">Skills</span></h2>
+    <div class="divider" style="margin:0.5rem auto 2.5rem;"></div>
+  </div>
+  <div class="skill-cards-grid">
+    <div class="skcard fade-up"><div class="skcard-icon">🔍</div><h4>SEO</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">📱</div><h4>Social Media</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">🎯</div><h4>Lead Gen</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">📊</div><h4>Excel / Sheets</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">🌐</div><h4>Web Research</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">🗂️</div><h4>Data Management</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">💼</div><h4>CRM Tools</h4></div>
+    <div class="skcard fade-up"><div class="skcard-icon">💰</div><h4>Paid Ads</h4></div>
+  </div>
+  <div class="skills-grid">
+    <div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>SEO Optimization</span><span class="skill-pct">92%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Social Media Marketing</span><span class="skill-pct">95%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Lead Generation</span><span class="skill-pct">88%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Paid Ads (Meta/Google)</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Excel / Google Sheets</span><span class="skill-pct">97%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="97"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Data Management</span><span class="skill-pct">99%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="99"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>Web Research</span><span class="skill-pct">93%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="93"></div></div>
+      </div>
+      <div class="skill-item fade-up">
+        <div class="skill-header"><span>CRM Tools</span><span class="skill-pct">87%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-w="87"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESUME ===== -->
+<section id="resume">
+  <div style="text-align:center;margin-bottom:3rem;">
+    <span class="section-label">// My Background</span>
+    <h2 class="section-title">Resume & <span class="title-accent">Experience</span></h2>
+    <div class="divider" style="margin:0.5rem auto;"></div>
+  </div>
+  <div class="resume-grid">
+    <div>
+      <div class="resume-section">
+        <h3>Profile Summary</h3>
+        <p style="color:rgba(240,244,255,0.6);font-size:0.9rem;line-height:1.7;">Mawia Raza is a Digital Marketing and Data Entry Specialist focused on SEO, social media growth, lead generation, and accurate data management. Passionate about delivering measurable results for international clients with a commitment to quality and professionalism.</p>
+      </div>
+      <div class="resume-section">
+        <h3>Core Skills</h3>
+        <div>
+          <span class="resume-tag">Digital Marketing Strategy</span>
+          <span class="resume-tag">SEO & Social Media</span>
+          <span class="resume-tag">Lead Generation</span>
+          <span class="resume-tag">Data Entry & Processing</span>
+          <span class="resume-tag">Web Research</span>
+          <span class="resume-tag">Excel & Google Sheets</span>
+          <span class="resume-tag">Paid Ads</span>
+          <span class="resume-tag">CRM Management</span>
+          <span class="resume-tag">Virtual Assistance</span>
+        </div>
+      </div>
+      <div class="resume-section">
+        <h3>Strengths</h3>
+        <div class="resume-item"><h4>⚡ Fast Learner</h4><p>Rapidly adapts to new tools, platforms, and client needs</p></div>
+        <div class="resume-item"><h4>🎯 Detail-Oriented</h4><p>Meticulous approach to every task ensuring accuracy</p></div>
+        <div class="resume-item"><h4>💬 Strong Communicator</h4><p>Clear, timely communication with clients at all stages</p></div>
+        <div class="resume-item"><h4>⏰ Time Management</h4><p>Consistently delivers projects on or ahead of schedule</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="resume-section">
+        <h3>Experience</h3>
+        <div class="resume-item">
+          <h4>Freelance Digital Marketing Specialist</h4>
+          <p>2022 – Present | Remote / International Clients</p>
+          <p style="margin-top:0.5rem;">SEO campaigns, social media growth strategies, lead generation systems, and paid advertising for clients in UK, UAE, USA, and Pakistan.</p>
+        </div>
+        <div class="resume-item">
+          <h4>Data Entry & Admin Specialist</h4>
+          <p>2021 – Present | Remote / Upwork / Direct Clients</p>
+          <p style="margin-top:0.5rem;">Bulk data entry, PDF/Excel conversion, web research, data cleaning and CRM management for real estate, e-commerce, and SaaS companies.</p>
+        </div>
+        <div class="resume-item">
+          <h4>Virtual Assistant</h4>
+          <p>2022 – 2024 | Remote</p>
+          <p style="margin-top:0.5rem;">Handled email management, scheduling, research, and administrative tasks for multiple small business owners across different time zones.</p>
+        </div>
+      </div>
+      <div class="resume-section">
+        <!-- EDITABLE: Update education details below -->
+        <h3>Education</h3>
+        <div class="resume-item">
+          <h4>Bachelor's Degree (Editable)</h4>
+          <p>University Name | Year Range</p>
+          <p style="margin-top:0.5rem;font-style:italic;color:rgba(240,244,255,0.3);">Edit this section with your actual education details</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2rem;">
+    <!-- Resume opens Google Drive PDF -->
+    <a href="https://drive.google.com/file/d/1BRwdYgBsjJ5-b1WcJ5jC1LABKR_uCuWE/view?usp=sharing" target="_blank" class="btn-download">
+      <i class="fas fa-file-pdf"></i> View / Download Resume
+    </a>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="fade-up">
+      <span class="section-label">// Get In Touch</span>
+      <h2 class="contact-info"><span class="section-title">Let's Work<br><span class="title-accent">Together</span></span></h2>
+      <div class="divider"></div>
+      <p class="contact-info" style="color:rgba(240,244,255,0.6);margin-bottom:2rem;">Ready to grow your business or need reliable data management? Reach out — I respond within 24 hours.</p>
+      <div class="contact-links">
+        <a href="mailto:razamuawia@gmail.com" class="clink">
+          <div class="clink-icon"><i class="fas fa-envelope"></i></div>
+          <div class="clink-text"><span>Email</span><strong>razamuawia@gmail.com</strong></div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/mawia-raza-a115923b7/" target="_blank" class="clink">
+          <div class="clink-icon" style="background:linear-gradient(135deg,#0077b5,#005885);"><i class="fab fa-linkedin-in"></i></div>
+          <div class="clink-text"><span>LinkedIn</span><strong>mawia-raza-a115923b7</strong></div>
+        </a>
+      </div>
+      <div class="social-row">
+        <a href="https://www.linkedin.com/in/mawia-raza-a115923b7/" target="_blank" class="soc-btn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/mawia.raza.2025" target="_blank" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/mawiarazaoffical?igsh=N2FtamhlYWpvazRp" target="_blank" class="soc-btn"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:razamuawia@gmail.com" class="soc-btn"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="contact-form fade-up" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:1.5rem;">
+      <div style="font-size:4rem;">🚀</div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;margin-bottom:0.5rem;">Ready to Work Together?</h3>
+      <p style="color:rgba(240,244,255,0.55);font-size:0.95rem;max-width:360px;">Click below to start the process — I'll personally review your project and get back to you within 24 hours.</p>
+      <button onclick="openFunnel()" class="btn-primary" style="border:none;cursor:pointer;font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fas fa-handshake" style="margin-right:0.6rem;"></i>Hire Me Now
+      </button>
+      <p style="font-size:0.75rem;color:rgba(240,244,255,0.3);">Takes less than 2 minutes • No commitment required</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-logo">MR.</div>
+  <p>© 2025 Mawia Raza. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+
+<!-- ========== FUNNEL SYSTEM ========== -->
+
+<!-- FUNNEL PAGE 1: ENTRY -->
+<div class="funnel-page" id="funnel1">
+  <div class="funnel-nav">
+    <div class="nav-logo">MR.</div>
+    <div class="funnel-progress">
+      <div class="fpstep active"></div>
+      <div class="fpstep"></div>
+      <div class="fpstep"></div>
+    </div>
+    <button class="funnel-close" onclick="closeFunnel()">✕ Back to Portfolio</button>
+  </div>
+  <div class="funnel-content">
+    <div class="funnel-box">
+      <span class="section-label">// Exclusive Consultation</span>
+      <h1>Are You Ready to <span class="title-accent">Grow Your Business</span> Online?</h1>
+      <p>I work with serious business owners who want real, measurable results — not just "likes." If you're ready to invest in your growth, let's talk.</p>
+      <div style="background:var(--glass);border:1px solid var(--border);border-radius:16px;padding:2rem;margin:2rem 0;text-align:left;">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;">
+          <span style="font-size:1.5rem;">✅</span><span>Digital Marketing strategy tailored to your business</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;">
+          <span style="font-size:1.5rem;">✅</span><span>Accurate data management that saves you time and money</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;">
+          <span style="font-size:1.5rem;">✅</span><span>Results-driven approach with transparent reporting</span>
+        </div>
+      </div>
+      <button class="btn-primary" style="border:none;cursor:pointer;font-size:1rem;padding:1rem 3rem;" onclick="goFunnel(2)">
+        Continue <i class="fas fa-arrow-right" style="margin-left:0.5rem;"></i>
+      </button>
+      <p style="margin-top:1rem;font-size:0.75rem;color:rgba(240,244,255,0.3);">Takes less than 2 minutes • No commitment required</p>
+    </div>
+  </div>
+</div>
+
+<!-- FUNNEL PAGE 2: QUALIFICATION -->
+<div class="funnel-page" id="funnel2">
+  <div class="funnel-nav">
+    <div class="nav-logo">MR.</div>
+    <div class="funnel-progress">
+      <div class="fpstep done"></div>
+      <div class="fpstep active"></div>
+      <div class="fpstep"></div>
+    </div>
+    <button class="funnel-close" onclick="closeFunnel()">✕ Back to Portfolio</button>
+  </div>
+  <div class="funnel-content">
+    <div class="funnel-box">
+      <span class="section-label">// Quick Qualification</span>
+      <h1>Let's Make Sure <span class="title-accent">We're a Good Fit</span></h1>
+      <p>Answer 2 quick questions so I can prepare the right strategy for you:</p>
+
+      <div class="funnel-q" id="fq1">
+        <label>1. Do you have an existing business?</label>
+        <div class="funnel-options">
+          <div class="fopt yes-opt" id="q1yes" onclick="selectFopt('q1','yes')"><span class="fopt-icon">🏢</span>Yes, I have a business</div>
+          <div class="fopt" id="q1no" onclick="selectFopt('q1','no')"><span class="fopt-icon">🌱</span>Not yet — planning to start</div>
+        </div>
+      </div>
+
+      <div class="funnel-q" id="fq2">
+        <label>2. Do you have a budget to invest in marketing or services?</label>
+        <div class="funnel-options">
+          <div class="fopt yes-opt" id="q2yes" onclick="selectFopt('q2','yes')"><span class="fopt-icon">💰</span>Yes, I have budget</div>
+          <div class="fopt" id="q2no" onclick="selectFopt('q2','no')"><span class="fopt-icon">🚫</span>Not currently</div>
+        </div>
+      </div>
+
+      <!-- Shown when no budget at all -->
+      <div class="funnel-denied" id="funnelDenied">
+        <p>⚠️ <strong>This service requires a minimum investment budget.</strong><br><br>When you're ready to invest in your growth, come back — I'd love to help you scale!</p>
+        <button class="btn-outline" style="margin-top:1.5rem;cursor:pointer;" onclick="closeFunnel()">Back to Portfolio</button>
+      </div>
+
+      <!-- Shown when no business but has budget -->
+      <div class="funnel-denied" id="funnelNoBizBudget" style="background:rgba(6,182,212,0.08);border-color:rgba(6,182,212,0.3);">
+        <p style="color:rgba(6,182,212,0.9);">💡 <strong>Great — you have a budget and a vision!</strong><br><br>Even without an existing business, I can help you plan your digital presence and get started the right way. Let's book a discovery call.</p>
+        <button class="btn-primary" style="margin-top:1.5rem;cursor:pointer;border:none;" onclick="goFunnel(3)">
+          Book a Free Meeting <i class="fas fa-calendar-alt" style="margin-left:0.5rem;"></i>
+        </button>
+      </div>
+
+      <button class="btn-primary" id="funnelNextBtn" style="border:none;cursor:pointer;font-size:1rem;padding:1rem 3rem;display:none;" onclick="goFunnel(3)">
+        Continue <i class="fas fa-arrow-right" style="margin-left:0.5rem;"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- FUNNEL PAGE 3: FINAL -->
+<div class="funnel-page" id="funnel3">
+  <div class="funnel-nav">
+    <div class="nav-logo">MR.</div>
+    <div class="funnel-progress">
+      <div class="fpstep done"></div>
+      <div class="fpstep done"></div>
+      <div class="fpstep active"></div>
+    </div>
+    <button class="funnel-close" onclick="closeFunnel()">✕ Back to Portfolio</button>
+  </div>
+  <div class="funnel-content" style="align-items:flex-start;padding:3rem 2rem;">
+    <div class="funnel-box" style="max-width:700px;">
+      <span class="section-label">// Final Step</span>
+      <h1>You Qualify for a <span class="title-accent">Free Strategy Session</span></h1>
+      <p style="margin-bottom:2rem;">Congratulations! Let's discuss how I can help your business grow. Fill out the form below and I'll personally review your project.</p>
+
+      <div class="f3-grid">
+        <div class="f3-trust"><i class="fas fa-shield-alt"></i><strong>100% Free</strong>Consultation</div>
+        <div class="f3-trust"><i class="fas fa-clock"></i><strong>24 Hours</strong>Response Time</div>
+        <div class="f3-trust"><i class="fas fa-lock"></i><strong>Private</strong>& Confidential</div>
+      </div>
+
+      <!-- Meeting booking option -->
+      <div style="background:linear-gradient(135deg,rgba(124,58,237,0.15),rgba(6,182,212,0.1));border:1px solid rgba(124,58,237,0.3);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+        <div>
+          <div style="font-weight:700;font-size:1rem;margin-bottom:0.3rem;">📅 Prefer a Live Meeting?</div>
+          <div style="color:rgba(240,244,255,0.55);font-size:0.85rem;">Book a free 30-min strategy call on Calendly — pick a time that works for you.</div>
+        </div>
+        <button onclick="openCal()" class="btn-primary" style="border:none;cursor:pointer;white-space:nowrap;padding:0.7rem 1.5rem;font-size:0.85rem;">
+          <i class="fas fa-calendar-check" style="margin-right:0.5rem;"></i>Book Meeting
+        </button>
+      </div>
+
+      <div class="contact-form funnel-form" style="background:var(--glass);border:1px solid var(--border);border-radius:20px;padding:2rem;">
+
+        <!-- WhatsApp direct contact banner -->
+        <div style="display:flex;align-items:center;gap:1rem;background:rgba(37,211,102,0.08);border:1px solid rgba(37,211,102,0.3);border-radius:12px;padding:1rem 1.2rem;margin-bottom:1.5rem;">
+          <span style="font-size:1.8rem;">💬</span>
+          <div>
+            <div style="font-weight:700;font-size:0.9rem;color:#25D366;">Prefer WhatsApp? Enter your number below!</div>
+            <div style="color:rgba(240,244,255,0.6);font-size:0.85rem;">Fill in your WhatsApp number in the form — I'll message you directly.</div>
+          </div>
+        </div>
+
+        <div id="funnelServiceBadge" style="display:none;background:rgba(124,58,237,0.12);border:1px solid rgba(124,58,237,0.35);border-radius:10px;padding:0.7rem 1.1rem;margin-bottom:1.2rem;font-size:0.85rem;color:var(--cyan2);">
+          🎯 Selected Service: <strong id="funnelServiceLabel"></strong>
+        </div>
+
+        <form onsubmit="handleFunnelSubmit(event)">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input id="f_name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label>Business Email *</label>
+            <input id="f_email" type="email" placeholder="your@business.com" required>
+          </div>
+          <div class="form-group">
+            <label>Business Name *</label>
+            <input id="f_biz" type="text" placeholder="Your company name" required>
+          </div>
+          <div class="form-group">
+            <label>Your WhatsApp Number *</label>
+            <input id="f_whatsapp" type="tel" placeholder="e.g. +92 300 1234567" required style="direction:ltr;">
+            <small style="color:rgba(240,244,255,0.4);font-size:0.75rem;margin-top:0.4rem;display:block;">📱 I'll reply to you on this WhatsApp number within 24 hours.</small>
+          </div>
+          <div class="form-group">
+            <label>Primary Goal / Service Needed</label>
+            <select id="f_goal">
+              <option value="">What do you need most?</option>
+              <option value="SEO Optimization">SEO Optimization</option>
+              <option value="Social Media Management">Social Media Management</option>
+              <option value="Lead Generation">Lead Generation</option>
+              <option value="Paid Ads Management">Paid Ads Management</option>
+              <option value="Growth Strategy">Growth Strategy</option>
+              <option value="Excel / Google Sheets">Excel / Google Sheets</option>
+              <option value="Web Research">Web Research</option>
+              <option value="PDF to Word/Excel">PDF to Word/Excel</option>
+              <option value="Data Cleaning & Formatting">Data Cleaning & Formatting</option>
+              <option value="Multiple Services">Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tell Me About Your Project *</label>
+            <textarea id="f_msg" rows="4" placeholder="Describe your business, current challenges, and what results you want to achieve..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;border:none;padding:1.1rem;cursor:pointer;font-size:1rem;">
+            Submit — Request Free Consultation <i class="fas fa-paper-plane" style="margin-left:0.5rem;"></i>
+          </button>
+          <p style="text-align:center;margin-top:1rem;font-size:0.78rem;color:rgba(240,244,255,0.35);">
+            📧 razamuawia@gmail.com · Response within 24 hours
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CALENDLY MEETING MODAL -->
+<div class="cal-modal" id="calModal">
+  <div class="cal-box">
+    <button class="cal-close" onclick="closeCal()">✕</button>
+    <h2>📅 Book a Free <span class="title-accent">Strategy Call</span></h2>
+    <p>Pick a date & time that works for you. Mawia will join the call ready to discuss your project.</p>
+    <!-- Calendly inline widget — official embed -->
+    <div class="cal-embed">
+      <div
+        class="calendly-inline-widget"
+        data-url="https://calendly.com/razamuawia/30min?hide_gdpr_banner=1&background_color=091428&text_color=f0f4ff&primary_color=7c3aed"
+        style="min-width:280px;height:420px;border-radius:14px;overflow:hidden;">
+      </div>
+    </div>
+    <p style="font-size:0.73rem;color:rgba(240,244,255,0.3);margin-top:1rem;">Powered by Calendly · razamuawia@gmail.com</p>
+  </div>
+</div>
+<!-- Calendly widget script -->
+<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<!-- SUCCESS OVERLAY -->
+<div id="successMsg" style="display:none;position:fixed;inset:0;z-index:99999;background:rgba(5,13,26,0.97);display:none;align-items:center;justify-content:center;text-align:center;">
+  <div style="max-width:500px;padding:2rem;">
+    <div style="font-size:5rem;margin-bottom:1.5rem;">✅</div>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;margin-bottom:1rem;">Message Sent!</h2>
+    <p style="color:rgba(240,244,255,0.65);margin-bottom:2rem;">Thank you for reaching out! Mawia will review your project and respond within 24 hours.</p>
+    <button class="btn-primary" style="border:none;cursor:pointer;" onclick="closeSuccess()">Back to Portfolio</button>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+// ALL JS — correct declaration order, no forward references
+// ═══════════════════════════════════════════════════════════
+
+// NAV
+function toggleNav(){ document.getElementById('navLinks').classList.toggle('open'); }
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  if(nav) nav.style.background = window.scrollY > 50 ? 'rgba(5,13,26,0.97)' : 'rgba(5,13,26,0.85)';
+});
+
+// ── TESTIMONIAL SLIDER (defined before renderAllReviews needs them) ──
+let testiIdx = 0;
+function updateTesti(){
+  const cards = document.querySelectorAll('.testi-card');
+  const track = document.getElementById('testiTrack');
+  if(track) track.style.transform = `translateX(-${testiIdx * 100}%)`;
+  document.querySelectorAll('.tdot').forEach((d,i) => d.classList.toggle('active', i === testiIdx));
+}
+function slideTesti(dir){
+  const cards = document.querySelectorAll('.testi-card');
+  if(!cards.length) return;
+  testiIdx = (testiIdx + dir + cards.length) % cards.length;
+  updateTesti();
+}
+function goTesti(i){ testiIdx = i; updateTesti(); }
+setInterval(() => slideTesti(1), 5000);
+
+// ── REVIEW SYSTEM (Pending → Admin Approve → Show) ──
+const DEFAULT_REVIEWS = [
+  { name:'Sarah Mitchell',  role:'E-commerce Business Owner, UK',  stars:5, text:'Mawia delivered outstanding results for our Instagram growth campaign. Within 3 months, our followers tripled and engagement soared. Highly professional, responsive, and truly understands modern marketing strategies.', status:'approved' },
+  { name:'James Rodriguez', role:'Real Estate Investor, USA',       stars:5, text:'The data entry work Mawia completed was impeccable. Over 10,000 records entered with 99.9% accuracy, delivered 2 days early. Will absolutely hire again for our next project. Exceptional quality.', status:'approved' },
+  { name:'Ahmed Al-Farsi',  role:'Digital Agency Director, UAE',    stars:5, text:"Our website traffic increased by 280% in 6 months thanks to Mawia's SEO strategy. The results speak for themselves. Transparent reporting, regular updates, and genuine expertise — I recommend him without hesitation.", status:'approved' }
+];
+
+const ADMIN_KEY = 'mr_admin_2024'; // change this to your secret password
+
+function loadAllReviews(){ try{ return JSON.parse(localStorage.getItem('mr_reviews_v2')) || []; } catch(e){ return []; } }
+function saveAllReviews(arr){ localStorage.setItem('mr_reviews_v2', JSON.stringify(arr)); }
+function starsHtml(n){ return '★'.repeat(n) + '☆'.repeat(5-n); }
+
+function renderAllReviews(){
+  const track  = document.getElementById('testiTrack');
+  const dotsEl = document.getElementById('testiDots');
+  if(!track || !dotsEl) return;
+  const userApproved = loadAllReviews().filter(r => r.status === 'approved');
+  const all = [...DEFAULT_REVIEWS, ...userApproved];
+  track.innerHTML  = '';
+  dotsEl.innerHTML = '';
+  all.forEach((r, i) => {
+    const card = document.createElement('div');
+    card.className = 'testi-card';
+    card.innerHTML = `<p class="testi-text">"${r.text}"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">${r.name.charAt(0).toUpperCase()}</div>
+        <div>
+          <div class="testi-name">${r.name}</div>
+          <div class="testi-role">${r.role||''}</div>
+          <div class="testi-stars" style="color:var(--gold);font-size:1rem;">${starsHtml(r.stars)}</div>
+        </div>
+      </div>`;
+    track.appendChild(card);
+    const dot = document.createElement('div');
+    dot.className = 'tdot' + (i===0 ? ' active' : '');
+    dot.onclick = (idx => () => goTesti(idx))(i);
+    dotsEl.appendChild(dot);
+  });
+  testiIdx = 0;
+  updateTesti();
+}
+
+function submitReview(e){
+  e.preventDefault();
+  const name  = document.getElementById('rv_name').value.trim();
+  const role  = document.getElementById('rv_role').value.trim();
+  const text  = document.getElementById('rv_text').value.trim();
+  const starEl = document.querySelector('.star-picker input:checked');
+  const stars = starEl ? parseInt(starEl.value) : 5;
+  const reviews = loadAllReviews();
+  // Save as PENDING — not shown until admin approves
+  reviews.push({ id: Date.now(), name, role, stars, text, status:'pending', date: new Date().toLocaleDateString() });
+  saveAllReviews(reviews);
+  // DO NOT call renderAllReviews() — pending reviews are not displayed
+  document.getElementById('reviewFormWrap').style.display = 'none';
+  document.getElementById('reviewThanks').style.display  = 'block';
+}
+
+function resetReviewForm(){
+  document.getElementById('reviewFormWrap').style.display = 'block';
+  document.getElementById('reviewThanks').style.display  = 'none';
+  ['rv_name','rv_role','rv_text'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+  const checked = document.querySelector('.star-picker input:checked');
+  if(checked) checked.checked = false;
+}
+
+// ── ADMIN PANEL ──
+// Access: type "adminlogin" anywhere on the page (no input focused)
+let adminBuffer = '';
+let adminLoggedIn = false;
+
+document.addEventListener('keydown', function(ev){
+  adminBuffer += ev.key.toLowerCase();
+  if(adminBuffer.length > 12) adminBuffer = adminBuffer.slice(-12);
+  if(adminBuffer.includes('adminlogin')){
+    adminBuffer = '';
+    const pw = prompt('Enter admin password:');
+    if(pw === ADMIN_KEY){ adminLoggedIn = true; openAdminPanel(); }
+    else { alert('Incorrect password.'); }
+  }
+});
+
+function openAdminPanel(){
+  let panel = document.getElementById('adminPanel');
+  if(!panel){
+    panel = document.createElement('div');
+    panel.id = 'adminPanel';
+    panel.style.cssText = 'position:fixed;inset:0;z-index:999999;background:rgba(5,13,26,0.98);overflow-y:auto;padding:2rem;';
+    document.body.appendChild(panel);
+  }
+  renderAdminPanel(panel);
+}
+
+function renderAdminPanel(panel){
+  const reviews = loadAllReviews();
+  const pending  = reviews.filter(r => r.status === 'pending');
+  const approved = reviews.filter(r => r.status === 'approved');
+
+  panel.innerHTML = `
+    <div style="max-width:720px;margin:0 auto;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;">
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:2rem;">🔐 Admin — Review Moderation</h2>
+        <button onclick="document.getElementById('adminPanel').remove()" style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:0.5rem 1.2rem;border-radius:8px;cursor:pointer;">✕ Close</button>
+      </div>
+
+      <h3 style="color:#f0c040;margin-bottom:1rem;">⏳ Pending Reviews (${pending.length})</h3>
+      ${pending.length === 0 ? '<p style="color:rgba(255,255,255,0.4);margin-bottom:2rem;">No pending reviews.</p>' : ''}
+      ${pending.map(r => `
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(240,192,64,0.3);border-radius:14px;padding:1.2rem;margin-bottom:1rem;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.5rem;">
+            <div>
+              <strong>${escHtml(r.name)}</strong> <span style="color:rgba(255,255,255,0.5);font-size:0.82rem;">${escHtml(r.role||'')} · ${r.date||''}</span><br>
+              <span style="color:#f0c040;">${starsHtml(r.stars)}</span>
+            </div>
+            <div style="display:flex;gap:0.5rem;">
+              <button onclick="approveReview(${r.id})" style="background:#16a34a;border:none;color:#fff;padding:0.4rem 1rem;border-radius:8px;cursor:pointer;">✅ Approve</button>
+              <button onclick="deleteReview(${r.id})" style="background:#dc2626;border:none;color:#fff;padding:0.4rem 1rem;border-radius:8px;cursor:pointer;">🗑 Delete</button>
+            </div>
+          </div>
+          <p style="margin-top:0.7rem;color:rgba(240,244,255,0.75);font-size:0.9rem;">"${escHtml(r.text)}"</p>
+        </div>`).join('')}
+
+      <h3 style="color:#22d3ee;margin:1.5rem 0 1rem;">✅ Approved Reviews (${approved.length})</h3>
+      ${approved.length === 0 ? '<p style="color:rgba(255,255,255,0.4);">No approved reviews yet.</p>' : ''}
+      ${approved.map(r => `
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(34,211,238,0.2);border-radius:14px;padding:1.2rem;margin-bottom:1rem;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.5rem;">
+            <div>
+              <strong>${escHtml(r.name)}</strong> <span style="color:rgba(255,255,255,0.5);font-size:0.82rem;">${escHtml(r.role||'')} · ${r.date||''}</span><br>
+              <span style="color:#f0c040;">${starsHtml(r.stars)}</span>
+            </div>
+            <button onclick="deleteReview(${r.id})" style="background:#dc2626;border:none;color:#fff;padding:0.4rem 1rem;border-radius:8px;cursor:pointer;">🗑 Delete</button>
+          </div>
+          <p style="margin-top:0.7rem;color:rgba(240,244,255,0.75);font-size:0.9rem;">"${escHtml(r.text)}"</p>
+        </div>`).join('')}
+    </div>`;
+}
+
+function escHtml(str){ return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function approveReview(id){
+  const reviews = loadAllReviews();
+  const idx = reviews.findIndex(r => r.id === id);
+  if(idx > -1){ reviews[idx].status = 'approved'; saveAllReviews(reviews); renderAllReviews(); }
+  const panel = document.getElementById('adminPanel');
+  if(panel) renderAdminPanel(panel);
+}
+
+function deleteReview(id){
+  if(!confirm('Delete this review permanently?')) return;
+  const reviews = loadAllReviews().filter(r => r.id !== id);
+  saveAllReviews(reviews);
+  renderAllReviews();
+  const panel = document.getElementById('adminPanel');
+  if(panel) renderAdminPanel(panel);
+}
+
+// ── FADE IN OBSERVER ──
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold:0.1 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// ── COUNTERS ──
+const counterObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting && !e.target.counted){
+      e.target.counted = true;
+      const target = +e.target.dataset.target;
+      const suffix = e.target.dataset.suffix || '+';
+      let current = 0;
+      const step = Math.ceil(target/60);
+      const timer = setInterval(() => {
+        current += step;
+        if(current >= target){ current = target; clearInterval(timer); }
+        e.target.textContent = current + suffix;
+      }, 30);
+    }
+  });
+}, { threshold:0.5 });
+document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
+
+// ── SKILL BARS ──
+const skillObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting) e.target.querySelectorAll('.skill-fill').forEach(bar => { bar.style.width = bar.dataset.w + '%'; });
+  });
+}, { threshold:0.3 });
+const skillSection = document.getElementById('skills');
+if(skillSection) skillObs.observe(skillSection);
+
+// ── SERVICE FILTER ──
+function filterServices(cat, btn){
+  document.querySelectorAll('.stab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.svc-card').forEach(c => {
+    c.style.display = (cat==='all' || c.dataset.cat===cat) ? 'block' : 'none';
+  });
+}
+
+// ── CURRENCY CONVERTER ──
+const RATES   = { PKR:1, USD:0.00358, EUR:0.00330, GBP:0.00282, AED:0.01315, SAR:0.01344, CAD:0.00489, AUD:0.00554 };
+const SYMBOLS = { PKR:'PKR ', USD:'$', EUR:'€', GBP:'£', AED:'AED ', SAR:'SAR ', CAD:'CA$', AUD:'A$' };
+let activeCurrency = 'PKR';
+function setCurrency(cur){
+  activeCurrency = cur;
+  document.querySelectorAll('.cbtn').forEach(b => b.classList.toggle('active', b.textContent.includes(cur)));
+  renderPrices();
+}
+function renderPrices(){
+  document.querySelectorAll('.price-tag').forEach(el => {
+    const pkr = parseFloat(el.dataset.pkr);
+    const period = el.dataset.period || '';
+    const converted = pkr * RATES[activeCurrency];
+    const sym = SYMBOLS[activeCurrency];
+    const formatted = activeCurrency==='PKR'
+      ? sym + Math.round(converted).toLocaleString()
+      : sym + (converted < 10 ? converted.toFixed(2) : Math.round(converted).toLocaleString());
+    el.textContent = formatted + period;
+  });
+}
+(function autoDetect(){
+  try{
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    const locale = (navigator.language || '').toUpperCase();
+    let detected = 'PKR';
+    if(tz.includes('America') || locale.startsWith('EN-US')) detected = 'USD';
+    else if(tz.includes('Europe/London')) detected = 'GBP';
+    else if(tz.includes('Europe')) detected = 'EUR';
+    else if(tz.includes('Dubai') || tz.includes('Abu_Dhabi')) detected = 'AED';
+    else if(tz.includes('Riyadh') || tz.includes('Saudi')) detected = 'SAR';
+    else if(tz.includes('Toronto') || tz.includes('Vancouver')) detected = 'CAD';
+    else if(tz.includes('Sydney') || tz.includes('Melbourne')) detected = 'AUD';
+    setCurrency(detected);
+  } catch(e){ renderPrices(); }
+})();
+
+// ── FUNNEL STATE ──
+let fq1ans = null, fq2ans = null;
+
+function openFunnel(serviceName){
+  // Reset qualification state
+  fq1ans = null; fq2ans = null;
+  ['q1yes','q1no','q2yes','q2no'].forEach(id => {
+    const el = document.getElementById(id);
+    if(el) el.classList.remove('selected');
+  });
+  const denied  = document.getElementById('funnelDenied');
+  const noBiz   = document.getElementById('funnelNoBizBudget');
+  const nextBtn = document.getElementById('funnelNextBtn');
+  if(denied)  denied.classList.remove('show');
+  if(noBiz)   noBiz.classList.remove('show');
+  if(nextBtn) nextBtn.style.display = 'none';
+
+  if(serviceName){
+    _prefillService(serviceName);
+    goFunnel(3);
+  } else {
+    const badge = document.getElementById('funnelServiceBadge');
+    if(badge) badge.style.display = 'none';
+    goFunnel(1);
+  }
+}
+
+function _prefillService(serviceName){
+  const badge = document.getElementById('funnelServiceBadge');
+  const label = document.getElementById('funnelServiceLabel');
+  if(badge && label){ badge.style.display = 'block'; label.textContent = serviceName; }
+  const goalEl = document.getElementById('f_goal');
+  if(goalEl){
+    for(let i=0; i<goalEl.options.length; i++){
+      if(goalEl.options[i].value === serviceName){ goalEl.selectedIndex = i; break; }
+    }
+  }
+  const msgEl = document.getElementById('f_msg');
+  if(msgEl) msgEl.value = `I am interested in your ${serviceName} service. Please tell me more about pricing and process.`;
+}
+
+function closeFunnel(){
+  document.querySelectorAll('.funnel-page').forEach(p => p.classList.remove('active'));
+  document.body.style.overflow = '';
+  ['f_name','f_email','f_biz','f_whatsapp','f_msg'].forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
+  const goalEl = document.getElementById('f_goal'); if(goalEl) goalEl.selectedIndex = 0;
+  const badge  = document.getElementById('funnelServiceBadge'); if(badge) badge.style.display = 'none';
+}
+
+function goFunnel(n){
+  document.querySelectorAll('.funnel-page').forEach(p => p.classList.remove('active'));
+  const page = document.getElementById('funnel' + n);
+  if(page){ page.classList.add('active'); document.body.style.overflow = 'hidden'; }
+}
+
+function selectFopt(q, ans){
+  if(q === 'q1'){
+    fq1ans = ans;
+    document.getElementById('q1yes').classList.remove('selected');
+    document.getElementById('q1no').classList.remove('selected');
+    document.getElementById('q1' + ans).classList.add('selected');
+  } else {
+    fq2ans = ans;
+    document.getElementById('q2yes').classList.remove('selected');
+    document.getElementById('q2no').classList.remove('selected');
+    document.getElementById('q2' + ans).classList.add('selected');
+  }
+  checkFunnelQualify();
+}
+
+function checkFunnelQualify(){
+  const denied     = document.getElementById('funnelDenied');
+  const noBizBudget = document.getElementById('funnelNoBizBudget');
+  const nextBtn    = document.getElementById('funnelNextBtn');
+  denied.classList.remove('show');
+  noBizBudget.classList.remove('show');
+  nextBtn.style.display = 'none';
+  if(!fq1ans || !fq2ans) return;
+  if(fq2ans === 'no'){
+    denied.classList.add('show');
+  } else if(fq1ans === 'yes' && fq2ans === 'yes'){
+    nextBtn.style.display = 'inline-block';
+  } else if(fq1ans === 'no' && fq2ans === 'yes'){
+    noBizBudget.classList.add('show');
+  }
+}
+
+// ── BACKEND CONFIG ──
+const EMAILJS_SERVICE_ID  = 'service_7i6b5gw';
+const EMAILJS_TEMPLATE_ID = 'template_ijzbvga';
+const CALLMEBOT_APIKEY    = 'YOUR_CALLMEBOT_APIKEY';
+
+async function handleFunnelSubmit(e){
+  e.preventDefault();
+  const submitBtn = e.target.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:0.5rem;"></i>Sending...';
+
+  const name  = document.getElementById('f_name').value.trim();
+  const email = document.getElementById('f_email').value.trim();
+  const biz   = document.getElementById('f_biz').value.trim();
+  const waNum = document.getElementById('f_whatsapp').value.trim();
+  const goal  = document.getElementById('f_goal').value || 'Not specified';
+  const msg   = document.getElementById('f_msg').value.trim();
+
+  const waMessage = `🚀 *New Inquiry — Portfolio*\n\n👤 Name: ${name}\n📧 Email: ${email}\n🏢 Business: ${biz}\n📱 WhatsApp: ${waNum}\n🎯 Goal: ${goal}\n\n💬 Message:\n${msg}`;
+
+  const results = await Promise.allSettled([
+    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
+      from_name: name, from_email: email, business_name: biz, whatsapp: waNum, goal, message: msg, to_email: 'razamuawia@gmail.com'
+    }),
+    fetch(`https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(waNum)}&text=${encodeURIComponent(waMessage)}&apikey=${CALLMEBOT_APIKEY}`)
+  ]);
+
+  submitBtn.disabled = false;
+  submitBtn.innerHTML = 'Submit — Request Free Consultation <i class="fas fa-paper-plane" style="margin-left:0.5rem;"></i>';
+  closeFunnel();
+  showSuccess();
+}
+
+// ── CONTACT FORM ──
+function handleContact(e){ e.preventDefault(); showSuccess(); }
+
+// ── CALENDLY MODAL ──
+function openCal(){  document.getElementById('calModal').classList.add('open'); }
+function closeCal(){ document.getElementById('calModal').classList.remove('open'); }
+document.getElementById('calModal').addEventListener('click', function(e){ if(e.target===this) closeCal(); });
+
+// ── SUCCESS OVERLAY ──
+function showSuccess(){
+  const s = document.getElementById('successMsg');
+  if(s){ s.style.display = 'flex'; }
+}
+function closeSuccess(){
+  const s = document.getElementById('successMsg');
+  if(s){ s.style.display = 'none'; }
+}
+
+// ── INIT on load ──
+renderAllReviews();
+
+</script>
+</body>
+</html>
